@@ -353,7 +353,7 @@ def build():
 </div>
 {views}
 </main>
-<script src="assets/site.js"></script>
+<script src="assets/pages.js"></script>
 <script src="assets/alive.js"></script>
 <script src="assets/glimpse-data.js"></script>
 <script src="assets/glimpse.js"></script>
