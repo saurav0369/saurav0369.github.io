@@ -1,9 +1,25 @@
-# Saurav Sharma — Research Portfolio
+# saurav0369.github.io
 
-Personal research portfolio for my work on reliable decision-making under hidden mechanisms, consequential information acquisition, binding constraints, and rare failures.
+My research site: https://saurav0369.github.io
 
-**Live site:** https://saurav0369.github.io
+It is a static page with no framework and no tracking.
 
-Research affiliation: Independent Researcher.
+| Path | What it is |
+|---|---|
+| `index.html` | The page. Generated, so edit the source instead |
+| `src/build.py` | All the text, and the layout of each paper |
+| `src/figures.py`, `src/plates.py` | The charts |
+| `src/data/` | The results the charts are drawn from |
+| `assets/` | Styles, scripts, fonts and pictures |
 
-The repository contains the source for the public research portfolio and its evidence-oriented project pages.
+To change something, edit `src/` and rebuild:
+
+```
+pip install numpy scipy contourpy
+python3 src/build.py
+python3 -m http.server
+```
+
+The short files in `research/`, `writing/` and next to `index.html` send old addresses to the right place on the new page.
+
+Fonts: Newsreader and Geist, both under the SIL Open Font License.
