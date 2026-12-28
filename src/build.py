@@ -100,7 +100,7 @@ ACCEPTED = [
          links=links(('Paper', f'{GH}/reason-code-shopping/blob/main/paper/reason-code-shopping.pdf'),
                      ('Code', f'{GH}/reason-code-shopping')),
          fig=figure('reasons', 'One denied applicant, simulated, explained against four comparison groups. Bars show how '
-                               'much each factor adds to the predicted risk relative to that group (log-odds). Blue bars '
+                               'much each factor adds to the predicted risk relative to that group (log-odds). Pink bars '
                                'are the two reasons the letter gives. The fourth group was picked on separate cases to '
                                'keep postcode out, without filtering on postcode itself.'),
          found=['On simulated applicants, picking the comparison on purpose cut the share of letters that cite postcode '
